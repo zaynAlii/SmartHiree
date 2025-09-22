@@ -1,0 +1,8 @@
+{
+  "/main/friends/page": "app/main/friends/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/main/postjob/page": "app/main/postjob/page.js",
+  "/main/quiz/[jod_id]/page": "app/main/quiz/[jod_id]/page.js",
+  "/main/quiz/openQuiz/[quiz_id]/page": "app/main/quiz/openQuiz/[quiz_id]/page.js",
+  "/main/quiz/quizquestions/[...topic_id]/page": "app/main/quiz/quizquestions/[...topic_id]/page.js"
+}

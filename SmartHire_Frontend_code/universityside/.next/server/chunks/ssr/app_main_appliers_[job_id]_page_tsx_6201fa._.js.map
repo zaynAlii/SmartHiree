@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file://F%3A/smartHireFE/FYP_1/universityside/app/main/appliers/%5Bjob_id%5D/page.tsx"],"sourcesContent":["\"use client\"\r\n\r\nimport { str } from '@/app/store/slices/slice'\r\nimport React , {useState , useEffect} from 'react'\r\n\r\nconst page = async({params}:{params:Promise<{job_id:str}>}) => {\r\n  const Job_id = (await params).job_id\r\n  useEffect(() => {\r\n    // console.log(Job_id)\r\n    const fetchJob = async () => {\r\n      const response = await fetch(`http://localhost:8007/api/v1/jobposting/getapplierfor_jobs/${Job_id}`, {\r\n        method: 'GET',\r\n        headers: {\r\n          'Content-Type': 'application/json',\r\n        },\r\n      });\r\n      const data = await response.json();\r\n      console.log(data);\r\n    };\r\n\r\n\r\n\r\n\r\n  }, [])  \r\n    \r\n    \r\n    return (\r\n    <div>\r\n           \r\n\r\n\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default page"],"names":[],"mappings":";;;;AAGA;AAHA;;;AAKA,MAAM,OAAO,OAAM,EAAC,MAAM,EAAgC;IACxD,MAAM,SAAS,CAAC,MAAM,MAAM,EAAE,MAAM;IACpC,CAAA,GAAA,oUAAA,CAAA,YAAS,AAAD,EAAE;QACR,sBAAsB;QACtB,MAAM,WAAW;YACf,MAAM,WAAW,MAAM,MAAM,CAAC,2DAA2D,EAAE,QAAQ,EAAE;gBACnG,QAAQ;gBACR,SAAS;oBACP,gBAAgB;gBAClB;YACF;YACA,MAAM,OAAO,MAAM,SAAS,IAAI;YAChC,QAAQ,GAAG,CAAC;QACd;IAKF,GAAG,EAAE;IAGH,qBACA,6WAAC;;;;;AAML;uCAEe"}},
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

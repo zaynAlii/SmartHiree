@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+message NewUser {
+  string event_type = 1; // "new user"
+  int32 user_id = 2;
+  string username = 3;
+//   bool liked_status = 4; // true for like
+}

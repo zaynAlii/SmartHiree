@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file://F%3A/smartHireFE/FYP_1/universityside/app/main/chat/page.tsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst page = () => {\r\n  return (\r\n    <div className='flex justify-center items-center h-[80%]'>\r\n    <h1 className='text-4xl font-bold'>Welcome to the Chat  box</h1>\r\n</div>\r\n  )\r\n}\r\n\r\nexport default page"],"names":[],"mappings":";;;;;AAEA,MAAM,OAAO;IACX,qBACE,6WAAC;QAAI,WAAU;kBACf,cAAA,6WAAC;YAAG,WAAU;sBAAqB;;;;;;;;;;;AAGvC;uCAEe"}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 41, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 41, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

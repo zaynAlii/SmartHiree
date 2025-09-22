@@ -1,0 +1,3 @@
+{
+  "/(uniAuth)/log_in/[[...login]]/page": "app/(uniAuth)/log_in/[[...login]]/page.js"
+}
